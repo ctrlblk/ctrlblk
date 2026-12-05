@@ -1,2 +1,5 @@
 onlyBuiltDependencies:
   - "@ctrlblk/ctrlblk-filters"
+
+overrides:
+  rollup: ^4.59.0
